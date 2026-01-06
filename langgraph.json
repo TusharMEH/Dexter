@@ -1,0 +1,7 @@
+{
+    "graphs": {
+        "dexter": "./src/dexter/graph.py:dexter_graph"
+    },
+    "env": ".env",
+    "dependencies": ["."]
+}

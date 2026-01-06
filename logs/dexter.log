@@ -1,0 +1,132 @@
+2025-12-07 23:37:50 | INFO | Hello Dexter
+2025-12-10 19:46:12 | INFO | Hello Dexter
+2026-01-02 19:06:35 | INFO | LangSmith initialized | Project: dexter
+2026-01-02 19:06:35 | INFO | Classifying intent | Query: I have knee pain since yesterday
+2026-01-02 19:06:56 | INFO | Intent: ortho | Confidence: 0.9
+2026-01-02 19:06:56 | INFO | Routing based on intent: ortho
+2026-01-02 19:06:56 | INFO | Ortho agent processing: I have knee pain since yesterday
+2026-01-02 19:07:00 | INFO | Ortho agent completed
+2026-01-02 19:07:00 | INFO | Summarizer processing response
+2026-01-02 19:07:05 | INFO | Summarizer completed
+2026-01-02 19:07:05 | INFO | Classifying intent | Query: My heart beats very fast sometimes
+2026-01-02 19:07:07 | INFO | Intent: cardio | Confidence: 0.9
+2026-01-02 19:07:07 | INFO | Routing based on intent: cardio
+2026-01-02 19:07:07 | INFO | Cardio agent processing: My heart beats very fast sometimes
+2026-01-02 19:07:12 | INFO | Cardio agent completed
+2026-01-02 19:07:12 | INFO | Summarizer processing response
+2026-01-02 19:07:18 | INFO | Summarizer completed
+2026-01-02 19:07:18 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-02 19:07:20 | INFO | Intent: endo | Confidence: 0.9
+2026-01-02 19:07:20 | INFO | Routing based on intent: endo
+2026-01-02 19:07:20 | INFO | Endo agent processing: I need to check my thyroid levels
+2026-01-02 19:07:26 | INFO | Endo agent completed
+2026-01-02 19:07:26 | INFO | Summarizer processing response
+2026-01-02 19:07:32 | INFO | Summarizer completed
+2026-01-02 19:07:32 | INFO | Classifying intent | Query: Hello, good morning!
+2026-01-02 19:07:33 | INFO | Intent: general | Confidence: 0.9
+2026-01-02 19:07:33 | INFO | Routing based on intent: general
+2026-01-02 19:07:33 | INFO | Summarizer processing response
+2026-01-02 19:14:08 | INFO | LangSmith initialized | Project: dexter
+2026-01-02 19:14:08 | INFO | Classifying intent | Query: I have knee pain since yesterday
+2026-01-02 19:14:15 | INFO | Intent: ortho | Confidence: 0.9
+2026-01-02 19:14:15 | INFO | Routing based on intent: ortho
+2026-01-02 19:14:15 | INFO | Ortho agent processing: I have knee pain since yesterday
+2026-01-02 19:14:18 | INFO | Ortho agent completed
+2026-01-02 19:14:18 | INFO | Summarizer processing response
+2026-01-02 19:14:23 | INFO | Summarizer completed
+2026-01-02 19:14:23 | INFO | Classifying intent | Query: My heart beats very fast sometimes
+2026-01-02 19:14:24 | INFO | Intent: cardio | Confidence: 0.9
+2026-01-02 19:14:24 | INFO | Routing based on intent: cardio
+2026-01-02 19:14:24 | INFO | Cardio agent processing: My heart beats very fast sometimes
+2026-01-02 19:14:29 | INFO | Cardio agent completed
+2026-01-02 19:14:29 | INFO | Summarizer processing response
+2026-01-02 19:14:35 | INFO | Summarizer completed
+2026-01-02 19:14:35 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-02 19:14:36 | INFO | Intent: endo | Confidence: 0.9
+2026-01-02 19:14:36 | INFO | Routing based on intent: endo
+2026-01-02 19:14:36 | INFO | Endo agent processing: I need to check my thyroid levels
+2026-01-02 19:14:42 | INFO | Endo agent completed
+2026-01-02 19:14:42 | INFO | Summarizer processing response
+2026-01-02 19:14:47 | INFO | Summarizer completed
+2026-01-02 19:14:47 | INFO | Classifying intent | Query: Hello, good morning!
+2026-01-02 19:14:48 | INFO | Intent: general | Confidence: 0.9
+2026-01-02 19:14:48 | INFO | Routing based on intent: general
+2026-01-02 19:14:48 | INFO | Summarizer processing response
+2026-01-04 14:16:17 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:16:17 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:16:17 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:16:25 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:16:25 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:16:25 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:17:04 | INFO | Classifying intent | Query: Hi, i have a querry
+2026-01-04 14:17:04 | INFO | Classifying intent | Query: Hi, i have a querry
+2026-01-04 14:17:16 | INFO | Intent: general | Confidence: 0.9
+2026-01-04 14:17:16 | INFO | Intent: general | Confidence: 0.9
+2026-01-04 14:17:16 | INFO | Routing based on intent: general
+2026-01-04 14:17:16 | INFO | Routing based on intent: general
+2026-01-04 14:17:16 | INFO | Summarizer processing response
+2026-01-04 14:17:16 | INFO | Summarizer processing response
+2026-01-04 14:17:24 | INFO | Summarizer completed
+2026-01-04 14:17:24 | INFO | Summarizer completed
+2026-01-04 14:22:31 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-04 14:22:31 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-04 14:22:34 | INFO | Intent: endo | Confidence: 0.9
+2026-01-04 14:22:34 | INFO | Intent: endo | Confidence: 0.9
+2026-01-04 14:22:34 | INFO | Routing based on intent: endo
+2026-01-04 14:22:34 | INFO | Routing based on intent: endo
+2026-01-04 14:22:34 | INFO | Endo agent processing: I need to check my thyroid levels
+2026-01-04 14:22:34 | INFO | Endo agent processing: I need to check my thyroid levels
+2026-01-04 14:22:39 | INFO | Endo agent completed
+2026-01-04 14:22:39 | INFO | Endo agent completed
+2026-01-04 14:22:39 | INFO | Summarizer processing response
+2026-01-04 14:22:39 | INFO | Summarizer processing response
+2026-01-04 14:22:45 | INFO | Summarizer completed
+2026-01-04 14:22:45 | INFO | Summarizer completed
+2026-01-04 14:23:49 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-04 14:23:49 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-04 14:23:52 | INFO | Intent: endo | Confidence: 0.9
+2026-01-04 14:23:52 | INFO | Intent: endo | Confidence: 0.9
+2026-01-04 14:23:52 | INFO | Routing based on intent: endo
+2026-01-04 14:23:52 | INFO | Routing based on intent: endo
+2026-01-04 14:23:52 | INFO | Endo agent processing: I need to check my thyroid levels
+2026-01-04 14:23:52 | INFO | Endo agent processing: I need to check my thyroid levels
+2026-01-04 14:23:57 | INFO | Endo agent completed
+2026-01-04 14:23:57 | INFO | Endo agent completed
+2026-01-04 14:23:57 | INFO | Summarizer processing response
+2026-01-04 14:23:57 | INFO | Summarizer processing response
+2026-01-04 14:24:02 | INFO | Summarizer completed
+2026-01-04 14:24:02 | INFO | Summarizer completed
+2026-01-04 14:24:47 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:24:47 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:24:47 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:25:08 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-04 14:25:08 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-04 14:25:19 | WARNING | Retry attempt 1 for _call_chain
+2026-01-04 14:25:19 | WARNING | Retry attempt 1 for _call_chain
+2026-01-04 14:25:21 | WARNING | Retry attempt 2 for _call_chain
+2026-01-04 14:25:21 | WARNING | Retry attempt 2 for _call_chain
+2026-01-04 14:25:23 | ERROR | Intent classification failed: RetryError[<Future at 0x2120c26c770 state=finished raised AuthenticationError>]
+2026-01-04 14:25:23 | ERROR | Intent classification failed: RetryError[<Future at 0x2120c26c770 state=finished raised AuthenticationError>]
+2026-01-04 14:25:23 | ERROR | Agent 'intent_classifier' failed: RetryError[<Future at 0x2120c26c770 state=finished raised AuthenticationError>]
+2026-01-04 14:25:23 | ERROR | Agent 'intent_classifier' failed: RetryError[<Future at 0x2120c26c770 state=finished raised AuthenticationError>]
+2026-01-04 14:25:23 | INFO | Routing based on intent: unknown
+2026-01-04 14:25:23 | INFO | Routing based on intent: unknown
+2026-01-04 14:25:23 | INFO | Summarizer processing response
+2026-01-04 14:25:23 | INFO | Summarizer processing response
+2026-01-04 14:31:36 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:31:37 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:31:37 | INFO | LangSmith initialized | Project: dexter
+2026-01-04 14:31:37 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-04 14:31:37 | INFO | Classifying intent | Query: I need to check my thyroid levels
+2026-01-04 14:31:45 | INFO | Intent: endo | Confidence: 0.9
+2026-01-04 14:31:45 | INFO | Intent: endo | Confidence: 0.9
+2026-01-04 14:31:45 | INFO | Routing based on intent: endo
+2026-01-04 14:31:45 | INFO | Routing based on intent: endo
+2026-01-04 14:31:45 | INFO | Endo agent processing: I need to check my thyroid levels
+2026-01-04 14:31:45 | INFO | Endo agent processing: I need to check my thyroid levels
+2026-01-04 14:31:50 | INFO | Endo agent completed
+2026-01-04 14:31:50 | INFO | Endo agent completed
+2026-01-04 14:31:50 | INFO | Summarizer processing response
+2026-01-04 14:31:50 | INFO | Summarizer processing response
+2026-01-04 14:31:59 | INFO | Summarizer completed
+2026-01-04 14:31:59 | INFO | Summarizer completed
